@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_gopher\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2008-05-05 18:35+0300\n"
-"Last-Translator: Viesturs Zarins <viesturs.zarins@mii.lu.lv>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <locale@laka.lv>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,17 +23,17 @@ msgstr ""
 #: kio_gopher.cpp:91
 #, kde-format
 msgid "Connecting to %1..."
-msgstr "Pieslēdzas %1..."
+msgstr "Pieslēdzas %1…"
 
 #: kio_gopher.cpp:92
 #, kde-format
 msgid "%1 contacted. Retrieving data..."
-msgstr "%1 savienots. Ielādē datus..."
+msgstr "Sazinājās ar %1. Ielādē datus…"
 
 #: kio_gopher.cpp:106
 #, kde-format
 msgid "Retrieved %1 bytes from %2..."
-msgstr "Ielādēti %1 baiti no %2..."
+msgstr "Ielādēti %1 baiti no %2…"
 
 #: kio_gopher.cpp:315
 #, kde-format
